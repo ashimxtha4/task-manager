@@ -1,0 +1,22 @@
+{
+  "watch": ["src"],
+  "ext": "ts",
+  "ignore": [
+    "src/**/*.spec.ts",
+    "src/**/*.test.ts",
+    "dist",
+    ".git",
+    "node_modules"
+  ],
+  "exec": "ts-node --transpile-only src/server.ts",
+  "env": {
+    "NODE_ENV": "development",
+    "PORT": "5000",
+    "DB_HOST": "localhost",
+    "DB_PORT": "5432",
+    "DB_USER": "postgres",
+    "DB_PASSWORD": "password",
+    "DB_NAME": "task_manager",
+    "JWT_SECRET": "your-super-secret-jwt-key-change-this-in-production"
+  }
+}
