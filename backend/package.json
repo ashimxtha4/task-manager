@@ -5,9 +5,9 @@
   "main": "dist/server.js",
   "scripts": {
     "start": "node dist/server.js",
-    "dev": "ts-node-dev src/server.ts",
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
     "build": "tsc",
-   "seed:create": "npx sequelize-cli seed:create --name",
+    "seed:create": "npx sequelize-cli seed:create --name",
     "seed": "npx sequelize-cli db:seed:all",
     "migrate:create": "npx sequelize-cli migration:create --name",
     "migrate": "npx sequelize-cli db:migrate",

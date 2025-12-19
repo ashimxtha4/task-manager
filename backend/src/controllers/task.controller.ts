@@ -1,7 +1,7 @@
 import { Request, Response } from 'express';
 import { Op } from 'sequelize';
 import { Task } from '../models/task.model';
-import sequelize from '../config/database'
+import sequelize from '../config/database';
 
 interface AuthRequest extends Request {
   user?: { id: number };
